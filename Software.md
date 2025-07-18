@@ -31,3 +31,6 @@ See also [this issue discussion](https://github.com/atomic14/esp32-zxspectrum/is
 
 (things specific to BASIC in emulators go here)
 
+## Desktop emulator
+
+There is one. Write more about it here.
