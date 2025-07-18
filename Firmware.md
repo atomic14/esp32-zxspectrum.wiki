@@ -1,0 +1,1 @@
+something something build requirements platformio esp32 IDF etc
