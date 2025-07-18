@@ -38,6 +38,10 @@ Consider this incomplete!
 - Qwiic 1 - GPIO 5 SDA/6 SCL - not implemented in current firmware 0.0.9
 - Qwiic 2 - GPIO 43 SCL/44 SDA - will accept Wii Nunchuk as Kempston Joystick input
 
+## Joystick
+
+- firmware has support for a Wii Nunchuk as Kempston Joystick over Qwiic2 only
+
 ## Keyboard
 
 - standard ZX Spectrum layout including shifted modifiers
