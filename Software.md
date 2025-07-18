@@ -2,10 +2,15 @@
 
 see also [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware)
 
+Hidden feature: on the About screen, press T to get a Test screen which allows you to also test keycode input on the touch keyboard / attached peripherals. It also (loudly!) tests the speaker and mounts the SD card if present.
+(requires updating to firmware 0.0.9 from the esp32rainbow web page)
+
 ## ZX Spectrum emulator
 
 - 48K
 - 128K
+
+Note that the menu presented when you start the 128K emulator has to be navigated with CAPS/SHIFT held and 6/7 as UP/DOWN. This differs from the Main Menu / Loader menu where 5/6/7/8 work as arrow keys regardless of CAPS/SHIFT being pressed.
 
 ### LOAD/SAVE
 
