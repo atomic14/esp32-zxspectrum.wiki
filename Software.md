@@ -7,6 +7,8 @@ see also [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware)
 Hidden feature: on the About screen, press T to get a Test screen which allows you to also test keycode input on the touch keyboard / attached peripherals. It also (loudly!) tests the speaker and mounts the SD card if present.
 (requires updating to firmware 0.0.9 from the esp32rainbow web page)
 
+Tip: on the About screen, as well as 6/7 for down and up, press the first character of a menu entry to jump to that item, e.g. hit G to highlight Games.
+
 - [Time travel](https://esp32zx.substack.com/p/time-travel-a-fun-new-firmware-feature)
 
 
