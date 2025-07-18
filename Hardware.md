@@ -10,6 +10,7 @@ Consider this incomplete!
 ## Audio
 
 - speaker / buzzer
+  - 2W 8Ω speaker
   - volume control via boot button UI, saved to settings.json in flash
 - audio out jack (headphone)
 - (in principle the hardware supports I2S)
@@ -28,7 +29,7 @@ Consider this incomplete!
 
 ## Display
 
-- onboard display
+- onboard TFT display 320x240 pixels, 16 bits per pixel via ST7789 driver
 - HDMI out (future, [via RP2350 adapter](https://www.crowdsupply.com/atomic14/esp32-rainbow/updates/anyone-for-hdmi))
 
 ## Expansion port
@@ -52,8 +53,9 @@ Consider this incomplete!
 
 ## LED
 
-- D1/D2/D3
-- GPIO 1
+- D1 -> accessible via GPIO 1
+- D2 indicates that the 3V3 power supply is active
+- D3 indicates 5V power is available from the USB-C port
 
 ## QWIIC
 
