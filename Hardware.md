@@ -2,11 +2,13 @@
 
 Hint: there is a lot of useful information on the silkscreen on the reverse of the board!
 
+Consider this incomplete!
+
 ## Audio
 
 - speaker / buzzer
   - volume control via boot button UI, saved to settings.json in flash
-- audio out jack
+- audio out jack (headphone)
 - (in principle the hardware supports I2S)
 
 ## Battery
@@ -40,6 +42,11 @@ Hint: there is a lot of useful information on the silkscreen on the reverse of t
 
 - standard ZX Spectrum layout including shifted modifiers
 - useful [keycode reference here](http://slady.net/Sinclair-ZX-Spectrum-keyboard/)
+
+## LED
+
+- D1/D2/D3
+- GPIO 1
 
 ## QWIIC
 
