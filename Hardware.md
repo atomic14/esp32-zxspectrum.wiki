@@ -1,26 +1,54 @@
 [ESP32 S3 WROOM datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
 
-- Audio
-  - speaker / buzzer
-    - volume control via boot button UI, saved to settings.json in flash
-  - audio out jack
-- Battery
-  - tbd (something about connector size, polarity)
-- Expansion port
-  - tbd (something something pins/layout/pitch/connector)
-  - pinout printed on reverse of board
-- SD card
-  - (add something about formats, files, access)
-- I2C
-  - Qwiic 1 - GPIO 5 SDA/6 SCL - not implemented in current firmware 0.0.9
-  - Qwiic 2 - GPIO 43 SCL/44 SDA - will accept Wii Nunchuk as Kempston Joystick input
-- Keyboard
-- Display
-  - onboard display
-  - HDMI out (future, [via RP2350 adapter](https://www.crowdsupply.com/atomic14/esp32-rainbow/updates/anyone-for-hdmi))
-- Case
-  - tbd (something something link to some 3D models)
-- Wifi
-  - available in hardware (ESP32 S3), not implemented
-- Bluetooth
-  - available in hardware (ESP32 S3), not implemented
+Hint: there is a lot of useful information on the silkscreen on the reverse of the board!
+
+## Audio
+
+- speaker / buzzer
+  - volume control via boot button UI, saved to settings.json in flash
+- audio out jack
+- (in principle the hardware supports I2S)
+
+## Battery
+
+- tbd (something about connector size, polarity)
+
+## Bluetooth
+
+- available in hardware (ESP32 S3), not implemented
+
+## Case
+
+- tbd (something something link to some 3D models)
+
+## Display
+
+- onboard display
+- HDMI out (future, [via RP2350 adapter](https://www.crowdsupply.com/atomic14/esp32-rainbow/updates/anyone-for-hdmi))
+
+## Expansion port
+
+- tbd (something something pins/layout/pitch/connector)
+- pinout printed on reverse of board
+
+## I2C
+
+- Qwiic 1 - GPIO 5 SDA/6 SCL - not implemented in current firmware 0.0.9
+- Qwiic 2 - GPIO 43 SCL/44 SDA - will accept Wii Nunchuk as Kempston Joystick input
+
+## Keyboard
+
+- standard ZX Spectrum layout including shifted modifiers
+- useful [keycode reference here](http://slady.net/Sinclair-ZX-Spectrum-keyboard/)
+
+## QWIIC
+
+- see I2C above
+
+## SD card
+
+- (add something about formats, files, access)
+
+## Wifi
+
+- available in hardware (ESP32 S3), not implemented
