@@ -2,6 +2,8 @@
 
 see also [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware)
 
+**related repository:** [Firmware/Software](https://github.com/atomic14/esp32-zxspectrum) (this one, you're in it)
+
 Hidden feature: on the About screen, press T to get a Test screen which allows you to also test keycode input on the touch keyboard / attached peripherals. It also (loudly!) tests the speaker and mounts the SD card if present.
 (requires updating to firmware 0.0.9 from the esp32rainbow web page)
 
