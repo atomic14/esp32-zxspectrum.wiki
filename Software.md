@@ -5,6 +5,9 @@ see also [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware)
 Hidden feature: on the About screen, press T to get a Test screen which allows you to also test keycode input on the touch keyboard / attached peripherals. It also (loudly!) tests the speaker and mounts the SD card if present.
 (requires updating to firmware 0.0.9 from the esp32rainbow web page)
 
+- [Time travel](https://esp32zx.substack.com/p/time-travel-a-fun-new-firmware-feature)
+
+
 ## ZX Spectrum emulator
 
 - 48K
@@ -21,6 +24,8 @@ Tape loading is rudimentary at the moment. We don't handle any games that involv
 SAVE - won't do anything right now - but you can use the snapshot feature for that - just push the "boot" button and you'll get a special menu.
 
 This area is under investigation for improvement.
+
+See also [this issue discussion](https://github.com/atomic14/esp32-zxspectrum/issues/9).
 
 ### BASIC
 
