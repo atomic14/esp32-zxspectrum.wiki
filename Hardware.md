@@ -1,8 +1,6 @@
 
 **related repository:** [Hardware](https://github.com/atomic14/esp32-zxspectrum-hardware)
 
-[ESP32 S3 WROOM datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
-
 Hint: there is a lot of useful information on the silkscreen on the reverse of the board!
 
 Consider this incomplete!
@@ -29,8 +27,9 @@ Consider this incomplete!
 
 ## Display
 
-- onboard TFT display 320x240 pixels, 16 bits per pixel via ST7789 driver
+- onboard TFT display 320x240 pixels, 16 bits per pixel, via ST7789 driver
 - HDMI out (future, [via RP2350 adapter](https://www.crowdsupply.com/atomic14/esp32-rainbow/updates/anyone-for-hdmi))
+  - ideally someone will add a pinout / page here showing how to wire this up via a Pico 2 and DVI board 🙂 
 
 ## Expansion port
 
@@ -54,12 +53,16 @@ Consider this incomplete!
 ## LED
 
 - D1 -> accessible via GPIO 1
-- D2 indicates that the 3V3 power supply is active
-- D3 indicates 5V power is available from the USB-C port
+- D2 lit -> 3V3 power supply is active
+- D3 lit -> 5V power is available from the USB-C port
+
+## Microprocessor
+
+- [ESP32 S3 WROOM datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
 
 ## QWIIC
 
-- see I2C above
+- see [I2C](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#i2c) above
 
 ## SD card
 
@@ -68,3 +71,4 @@ Consider this incomplete!
 ## Wifi
 
 - available in hardware (ESP32 S3), not implemented
+  - could be used in future for wireless access to SD card, keyboard input, etc?
