@@ -1,6 +1,6 @@
 ## ESP32 Rainbow Loader
 
-see also [Firmware]
+see also [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware)
 
 ## ZX Spectrum emulator
 
