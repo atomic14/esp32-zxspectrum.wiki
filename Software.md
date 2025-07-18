@@ -36,3 +36,7 @@ See also [this issue discussion](https://github.com/atomic14/esp32-zxspectrum/is
 ## Desktop wrapper / launcher
 
 There is one. Write more about it here.
+
+## Tools
+
+There are tools that live on the website. Write more about them here.
