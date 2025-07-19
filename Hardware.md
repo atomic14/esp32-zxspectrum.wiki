@@ -15,7 +15,8 @@ Consider this incomplete!
 
 ## Battery
 
-- tbd (something about connector size, polarity)
+- 2 pin JST-PH 2.0 connector (the smaller one common with LiPo batteries)
+  - NB if you have batteries with Micro-JST / 1.25SH plugs, the larger ones, there are [adapters available](https://amzn.to/3GJ2mBV) so you don't have to solder or otherwise hack your connector cables. These work nicely.
 
 ## Bluetooth
 
