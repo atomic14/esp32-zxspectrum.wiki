@@ -1,7 +1,7 @@
 
 **related repository:** [Hardware](https://github.com/atomic14/esp32-zxspectrum-hardware)
 
-Hint: there is a lot of useful information on the silkscreen on the reverse of the board!
+**Hint:** there is a lot of useful information (pinouts and labels) on the silkscreen on the reverse of the board!
 
 Consider this incomplete!
 
@@ -58,7 +58,7 @@ Consider this incomplete!
 
 ## Microprocessor
 
-- [ESP32 S3 WROOM datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
+- ESP32 S3 WROOM - [datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
 
 ## QWIIC
 
