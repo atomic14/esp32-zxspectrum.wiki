@@ -13,7 +13,6 @@ In order to build the firmware, you need:
 
 - per [issue 12](https://github.com/atomic14/esp32-zxspectrum/issues/12)
 
-  The project uses PlatformIO with espressif32 Arduino core 2.0.17
-  PlatformIO has dropped support / no longer intends to update this.
+  The project uses PlatformIO with espressif32 Arduino core 2.0.17; PlatformIO has dropped support / no longer intends to update this.
 
   The platform is perfectly stable and at the moment there is no hard requirement to update to a newer ESP-IDF (ESP32-S3 is fully supported including wifi and bluetooth (although neither of these are currently in use in the ZX Emulator project)). However, in the future it may be desirable to find a way forward here.
