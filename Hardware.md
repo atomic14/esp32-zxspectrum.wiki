@@ -7,9 +7,9 @@ Consider this incomplete!
 
 ## Audio
 
-- speaker / buzzer
+- speaker / buzzer onboard
   - 2W 8Ω speaker
-  - volume control via boot button UI, saved to settings.json in flash
+  - volume controlled via boot button UI, saved to settings.json in flash
 - audio out jack (headphone)
 - (in principle the hardware supports I2S)
 
