@@ -37,8 +37,11 @@ See also [this issue discussion](https://github.com/atomic14/esp32-zxspectrum/is
 
 ## Desktop wrapper / launcher
 
-There is one. Write more about it here.
+In `desktop` there is a small wrapper that uses SDL to load the emulator in a desktop window for testing.
+
+See the [`README` file](https://github.com/atomic14/esp32-zxspectrum/tree/main/desktop#readme) for more information.
+Uses Cocoa on macOS and GTK on Linux for file chooser widgets.
 
 ## Tools
 
-There are tools that live on the website. Write more about them here.
+(There are tools that live on the website. Write more about them here.)
