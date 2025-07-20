@@ -1,9 +1,7 @@
 
 **related repository:** [Hardware](https://github.com/atomic14/esp32-zxspectrum-hardware)
 
-**Hint:** there is a lot of useful information (pinouts and labels) on the silkscreen on the [reverse of the board](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#reverse-of-board)
-
-Consider this incomplete!
+**Hint:** there is a lot of useful information (pinouts and labels) on the silkscreen on the [reverse of the board](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#reverse-of-board) and in the [Pinout section on the website](https://esp32rainbow.com/pinout).
 
 ## Audio
 
