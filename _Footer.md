@@ -1,1 +1,1 @@
-ESP32 Rainbow [website](https://esp32rainbow.com) | ESP32 Rainbow [on Crowd Supply](https://www.crowdsupply.com/atomic14/esp32-rainbow) | ESP32 Rainbow [newsletter](https://esp32zx.substack.com/)
+Project [Website](https://esp32rainbow.com) ||| Project [on Crowd Supply](https://www.crowdsupply.com/atomic14/esp32-rainbow) ||| [Newsletter](https://esp32zx.substack.com/)
