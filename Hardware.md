@@ -81,6 +81,7 @@
 - all digital I/O is 3V3-tolerant unless stated
 - 5V rail is supplied from USB-C
 - also see [battery](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#battery) above, and [LED](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#led) for power status information
+- [main documentation](https://esp32rainbow.com/docs#power)
 
 ## QWIIC
 
@@ -90,6 +91,7 @@
 
 - microSD card storage supported, FAT32 format
 - also accessible via website (either File Browser, or directly via the games catalog -> send to SD card)
+- [main documentation](https://esp32rainbow.com/docs#sd-card)
 
 ## Wifi
 
@@ -100,6 +102,9 @@
 
 ***
 
+➡️ [Hardware troubleshooting on main website](https://esp32rainbow.com/docs#troubleshooting)
+
+***
 
 ### Reverse of board
 
