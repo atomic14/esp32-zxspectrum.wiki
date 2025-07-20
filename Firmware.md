@@ -21,3 +21,5 @@ In order to build the firmware, you need:
 ## Upload
 
 You can upload new firmware to your ESP32 Rainbow using the PlatformIO IDE (Visual Studio Code), or [via the Firmware section on the website](https://esp32rainbow.com/firmware), which lists the currently released firmware versions.
+
+➡️ [Upgrading the firmware section on main website](https://esp32rainbow.com/docs#firmware)
