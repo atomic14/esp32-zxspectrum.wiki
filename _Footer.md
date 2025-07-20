@@ -1,1 +1,1 @@
-Project [Website](https://esp32rainbow.com) ||| Project [on Crowd Supply](https://www.crowdsupply.com/atomic14/esp32-rainbow) ||| [Newsletter](https://esp32zx.substack.com/)
+Main [Website](https://esp32rainbow.com) | [Crowd Supply](https://www.crowdsupply.com/atomic14/esp32-rainbow) project | [Newsletter](https://esp32zx.substack.com/)
