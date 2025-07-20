@@ -43,6 +43,10 @@
 - 18 (2x9) pins, 2.54mm pitch
 - pinout printed on reverse of board and in Pinout section of website
 
+## GPIO
+
+- tbd
+
 ## I2C
 
 - QWIIC 1 - GPIO 5 SDA/6 SCL - not implemented in current firmware 0.0.9
