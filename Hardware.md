@@ -25,6 +25,7 @@
 ## Case
 
 - tbd
+- the four mounting holes on the board are 2.5mm
 - if you design one, please 📢 [tell us and share it](https://github.com/atomic14/esp32-zxspectrum/discussions)!
 
 ## CPU
