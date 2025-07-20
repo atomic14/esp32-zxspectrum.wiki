@@ -30,6 +30,6 @@ This is a wiki, please contribute your discoveries and notes to help the communi
 ## Other resources
 
 - 🌐 [ESP32 Rainbow Website](https://esp32rainbow.com)
-- 📢 [ESP32 Rainbow newsletter](https://esp32zx.substack.com/) (Substack)
+- 📢 [ESP32 Rainbow newsletter](https://esp32zx.substack.com/)
 - 🛒 [ESP32 Rainbow on Crowd Supply](https://www.crowdsupply.com/atomic14/esp32-rainbow)
 - 🔗 [Some links to ZX Spectrum resources](https://github.com/atomic14/esp32-zxspectrum/wiki/ZX-Spectrum-resources)
