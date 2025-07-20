@@ -1,10 +1,15 @@
+<img align="right" src="https://github.com/atomic14/esp32-zxspectrum/blob/main/docs/images/esp32-rainbow.jpg" width="450" title="ESP32 Rainbow image"/>
 Hello! 👋🏻 
+<br clear="left"/>
 
 This is a wiki, please contribute your discoveries and notes to help the community.
+<br clear="left"/>
 
+> Feel free to ❓ ask questions or 💬 talk about what you're doing with the ESP32 Rainbow in [the Discussions](https://github.com/atomic14/esp32-zxspectrum/discussions) area.
 
-
-Feel free to ❓ ask questions or 💬 talk about what you're doing with the esp32rainbow in [the Discussions](https://github.com/atomic14/esp32-zxspectrum/discussions) area.
+<br clear="left"/>
+<br clear="left"/>
+<br clear="left"/>
 
 ## Wiki Sections
 
