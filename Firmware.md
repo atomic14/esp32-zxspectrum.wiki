@@ -9,6 +9,10 @@ In order to build the firmware, you need:
 - PlatformIO / [espressif 6.11](https://github.com/platformio/platform-espressif32/releases/tag/v6.11.0) [PINNED]
 - ESP-IDF 5.4.1
 
+## Upload
+
+You can upload new firmware to your esp32rainbow using the PlatformIO IDE (Visual Studio Code), or [via the Firmware section on the website](https://esp32rainbow.com/firmware), which lists the currently released firmware versions.
+
 ### Known issues
 
 - per [issue 12](https://github.com/atomic14/esp32-zxspectrum/issues/12)
