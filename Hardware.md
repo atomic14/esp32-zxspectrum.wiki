@@ -67,6 +67,11 @@
   - lit green -> 5V power is available from the USB-C port
   - lit red -> both battery and USB-C power attached
 
+## Memory
+
+- 8MB flash memory
+- 8MB PSRAM
+
 ## Microprocessor
 
 - ESP32 S3 WROOM - [datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
