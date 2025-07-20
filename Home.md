@@ -13,9 +13,9 @@ This is a wiki, please contribute your discoveries and notes to help the communi
 
 ## Wiki Sections
 
-- 📝 [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware) - building the code
-- 📝 [Hardware](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware) - about the physical hardware and accessing it from code
-- 📝 [Software](https://github.com/atomic14/esp32-zxspectrum/wiki/Software) - the loader that appears on the display, the ZX Spectrum emulators, etc. Hints, tips, gotchas, todos.
+- 📚 [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware) - building the code
+- 📚 [Hardware](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware) - about the physical hardware and accessing it from code
+- 📚 [Software](https://github.com/atomic14/esp32-zxspectrum/wiki/Software) - the loader that appears on the display, the ZX Spectrum emulators, etc. Hints, tips, gotchas, todos.
 
 ***
 
