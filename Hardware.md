@@ -57,9 +57,13 @@
 
 ## LED
 
-- D1 -> accessible via GPIO 1. Status / user LED (active-HIGH)
-- D2 lit green -> 3V3 power supply is active
-- D3 lit green -> 5V power is available from the USB-C port, lit red -> both battery and USB-C power attached
+- D1 
+  - status / user controllable LED (active-HIGH) -> accessible via GPIO 1
+- D2 
+  - lit green -> 3V3 power supply is active
+- D3 
+  - lit green -> 5V power is available from the USB-C port
+  - lit red -> both battery and USB-C power attached
 
 ## Microprocessor
 
