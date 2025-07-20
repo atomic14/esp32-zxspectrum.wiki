@@ -9,10 +9,6 @@ In order to build the firmware, you need:
 - PlatformIO / [espressif 6.11](https://github.com/platformio/platform-espressif32/releases/tag/v6.11.0) [PINNED]
 - ESP-IDF 5.4.1
 
-## Upload
-
-You can upload new firmware to your esp32rainbow using the PlatformIO IDE (Visual Studio Code), or [via the Firmware section on the website](https://esp32rainbow.com/firmware), which lists the currently released firmware versions.
-
 ### Known issues
 
 - per [issue 12](https://github.com/atomic14/esp32-zxspectrum/issues/12)
@@ -20,3 +16,8 @@ You can upload new firmware to your esp32rainbow using the PlatformIO IDE (Visua
   The project uses PlatformIO with espressif32 Arduino core 2.0.17; PlatformIO has dropped support / no longer intends to update this.
 
   The platform is perfectly stable and at the moment there is no hard requirement to update to a newer ESP-IDF (ESP32-S3 is fully supported including wifi and bluetooth (although neither of these are currently in use in the ZX Emulator project)). However, in the future it may be desirable to find a way forward here.
+
+
+## Upload
+
+You can upload new firmware to your esp32rainbow using the PlatformIO IDE (Visual Studio Code), or [via the Firmware section on the website](https://esp32rainbow.com/firmware), which lists the currently released firmware versions.
