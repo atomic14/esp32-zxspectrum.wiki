@@ -11,7 +11,7 @@ This is a wiki, please contribute your discoveries and notes to help the communi
 <br clear="left"/>
 <br clear="left"/>
 
-## Wiki Sections
+## Sections
 
 - 📚 [Firmware](https://github.com/atomic14/esp32-zxspectrum/wiki/Firmware) - building the code
 - 📚 [Hardware](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware) - about the physical hardware and accessing it from code
