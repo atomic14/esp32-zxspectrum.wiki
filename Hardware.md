@@ -19,11 +19,13 @@
 
 ## Bluetooth
 
+- Bluetooth 5.0 LE
 - available in hardware (ESP32 S3), not implemented
 
 ## Case
 
-- tbd (something something link to some 3D models)
+- tbd
+- if you design one, please 📢 [tell us and share it](https://github.com/atomic14/esp32-zxspectrum/discussions)!
 
 ## CPU
 
@@ -38,7 +40,7 @@
 ## Expansion port
 
 - 18 (2x9) pins, 2.54mm pitch
-- pinout printed on reverse of board
+- pinout printed on reverse of board and in Pinout section of website
 
 ## I2C
 
@@ -47,7 +49,7 @@
 
 ## Joystick
 
-- firmware has support for a Wii Nunchuk as Kempston Joystick over Qwiic2 only
+- firmware has support for a Wii Nunchuk as Kempston Joystick (over QWIIC 2 only)
 
 ## Keyboard
 
@@ -84,12 +86,14 @@
 
 - see [I2C](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#i2c) above
 
-## SD card
+## SD Card
 
-- (add something about formats, files, access)
+- microSD card storage supported, FAT32 format
+- also accessible via website (either File Browser, or directly via the games catalog -> send to SD card)
 
 ## Wifi
 
+- 2.4 GHz, 802.11 b/g/n onboard
 - available in hardware (ESP32 S3), not implemented
   - could be used in future for wireless access to SD card, keyboard input, etc?
 
