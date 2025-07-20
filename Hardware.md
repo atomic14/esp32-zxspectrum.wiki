@@ -6,8 +6,8 @@
 ## Audio
 
 - speaker / buzzer onboard
-  - PWM-driven mono speaker
-  - 2W 8Ω speaker
+  - PWM-driven mono speaker on GPIO3
+  - 2W 8Ω speaker attached
   - volume controlled via boot button UI, saved to settings.json in flash
 - audio out jack (headphone)
 - (in principle the hardware supports I2S)
