@@ -26,6 +26,10 @@ Consider this incomplete!
 
 - tbd (something something link to some 3D models)
 
+## CPU
+
+- see [microprocesor](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#microprocessor) below
+
 ## Display
 
 - onboard TFT display 320x240 pixels, 16 bits per pixel, via ST7789 driver
@@ -48,18 +52,20 @@ Consider this incomplete!
 
 ## Keyboard
 
-- standard ZX Spectrum layout including shifted modifiers
-- useful [keycode reference here](http://slady.net/Sinclair-ZX-Spectrum-keyboard/)
+- standard 40-key ZX Spectrum layout including shifted modifiers
+- capacitive touch
+- useful [keycode reference](http://slady.net/Sinclair-ZX-Spectrum-keyboard/)
 
 ## LED
 
 - D1 -> accessible via GPIO 1
-- D2 lit -> 3V3 power supply is active
-- D3 lit -> 5V power is available from the USB-C port
+- D2 lit green -> 3V3 power supply is active
+- D3 lit green -> 5V power is available from the USB-C port, lit red -> both battery and USB-C power attached
 
 ## Microprocessor
 
 - ESP32 S3 WROOM - [datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
+- dual core, clocked at 240 MHz
 
 ## QWIIC
 
