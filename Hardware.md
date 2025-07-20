@@ -1,13 +1,14 @@
 
 **related repository:** [Hardware](https://github.com/atomic14/esp32-zxspectrum-hardware)
 
-**Hint:** there is a lot of useful information (pinouts and labels) on the silkscreen on the reverse of the board!
+**Hint:** there is a lot of useful information (pinouts and labels) on the silkscreen on the [reverse of the board](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#reverse-of-board)
 
 Consider this incomplete!
 
 ## Audio
 
 - speaker / buzzer onboard
+  - PWM-driven mono speaker
   - 2W 8Ω speaker
   - volume controlled via boot button UI, saved to settings.json in flash
 - audio out jack (headphone)
@@ -38,7 +39,7 @@ Consider this incomplete!
 
 ## Expansion port
 
-- tbd (something something pins/layout/pitch/connector)
+- 18 (2x9) pins, 2.54mm pitch
 - pinout printed on reverse of board
 
 ## I2C
@@ -58,7 +59,7 @@ Consider this incomplete!
 
 ## LED
 
-- D1 -> accessible via GPIO 1
+- D1 -> accessible via GPIO 1. Status / user LED (active-HIGH)
 - D2 lit green -> 3V3 power supply is active
 - D3 lit green -> 5V power is available from the USB-C port, lit red -> both battery and USB-C power attached
 
@@ -66,6 +67,16 @@ Consider this incomplete!
 
 - ESP32 S3 WROOM - [datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
 - dual core, clocked at 240 MHz
+
+## Pinout
+
+- see [Pinout reference](https://esp32rainbow.com/pinout) on the esp32rainbow website, and the information [printed on the reverse of the board](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#reverse-of-board)
+
+## Power
+
+- all digital I/O is 3V3-tolerant unless stated
+- 5V rail is supplied from USB-C
+- also see [battery](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#battery) above, and [LED](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#led) for power status information
 
 ## QWIIC
 
@@ -79,3 +90,14 @@ Consider this incomplete!
 
 - available in hardware (ESP32 S3), not implemented
   - could be used in future for wireless access to SD card, keyboard input, etc?
+
+
+***
+
+
+### Reverse of board
+
+There doesn't seem to be a complete image of the reverse of the board anywhere in the repositories right now, so here's one from a photo of a production board. Useful reference.
+
+![reverse-fixed-scaled](https://github.com/user-attachments/assets/06c8b348-21cd-40c8-9c88-2f646161a0a7)
+
