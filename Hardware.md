@@ -42,8 +42,8 @@
 
 ## I2C
 
-- Qwiic 1 - GPIO 5 SDA/6 SCL - not implemented in current firmware 0.0.9
-- Qwiic 2 - GPIO 43 SCL/44 SDA - will accept Wii Nunchuk as Kempston Joystick input
+- QWIIC 1 - GPIO 5 SDA/6 SCL - not implemented in current firmware 0.0.9
+- QWIIC 2 - GPIO 43 SCL/44 SDA - will accept Wii Nunchuk as Kempston Joystick input
 
 ## Joystick
 
