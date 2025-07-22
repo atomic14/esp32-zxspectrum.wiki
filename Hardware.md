@@ -29,7 +29,7 @@
 
 ### Designs
 
-Bumper case by [@andypiper](https://github.com/andypiper) ([3dprint.social](https://3dprint.social/models/74k98v8lccgk), [Printables](https://www.printables.com/model/1362626-esp32-rainbow-bumper-case/comments))
+Bumper case by [@andypiper](https://github.com/andypiper) ([3dprint.social](https://3dprint.social/models/74k98v8lccgk), [Printables](https://www.printables.com/model/1362626-esp32-rainbow-bumper-case))
 
 <img src="https://github.com/user-attachments/assets/e449cd23-1655-4f83-bccb-330111cddd14" width="300" title="ESP32 Rainbow bumper case"/>
 
