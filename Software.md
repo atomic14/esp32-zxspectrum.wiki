@@ -52,4 +52,4 @@ Uses Cocoa on macOS and GTK on Linux for file chooser widgets.
 
 ### Command-line tools
 
-There are command-line versions of the `tap_2_z80` and `tap_2_wav` and tools that can be build from Makefiles in the `desktop` directory.
+There are command-line versions of the `tap_2_z80` and `tap_2_wav` programs that can be built from Makefiles in the `desktop` directory.
