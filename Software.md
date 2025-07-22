@@ -46,4 +46,10 @@ Uses Cocoa on macOS and GTK on Linux for file chooser widgets.
 
 ## Tools
 
-(There are tools that live on the website. Write more about them here.)
+### Tools on the website
+
+(to be written, maybe? but the content for each tool on the website is already very complete)
+
+### Command-line tools
+
+There are command-line versions of the `tap_2_z80` and `tap_2_wav` and tools that can be build from Makefiles in the `desktop` directory.
