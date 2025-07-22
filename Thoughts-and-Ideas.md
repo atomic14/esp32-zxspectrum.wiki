@@ -6,3 +6,13 @@ How about some ideas for things we want to fix / work on...
 * upload files over Wifi
 
 [ add your project or ideas here ]
+
+
+
+---
+
+todo / cleanup in existing code
+
+- [ ] proper per-platform Makefiles
+- [ ] document utils and tools
+- [ ] describe / extend hardware integration (GPIO, I2C)
