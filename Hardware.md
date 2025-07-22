@@ -24,9 +24,15 @@
 
 ## Case
 
-- tbd
 - the four mounting holes on the board are 2mm
 - if you design one, please 📢 [tell us and share it](https://github.com/atomic14/esp32-zxspectrum/discussions)!
+
+### models
+
+- bumper case by [@andypiper](https://github.com/andypiper) ([3dprint.social](https://3dprint.social/models/74k98v8lccgk), [Printables](https://www.printables.com/model/1362626-esp32-rainbow-bumper-case/comments))
+![IMG_7229](https://github.com/user-attachments/assets/e449cd23-1655-4f83-bccb-330111cddd14)
+
+
 
 ## CPU
 
