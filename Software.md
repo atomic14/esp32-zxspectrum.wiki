@@ -14,7 +14,7 @@ Tip: on the About screen, as well as 6/7 for down and up, press the first charac
 - [Time travel](https://esp32zx.substack.com/p/time-travel-a-fun-new-firmware-feature)
 
 
-## ZX Spectrum emulator
+## ZX Spectrum emulator 🌈 
 
 - 48K
 - 128K
