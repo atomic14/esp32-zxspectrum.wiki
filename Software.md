@@ -14,12 +14,14 @@ Tip: on the About screen, as well as 6/7 for down and up, press the first charac
 - [Time travel](https://esp32zx.substack.com/p/time-travel-a-fun-new-firmware-feature)
 
 
-## ZX Spectrum emulator 🌈 
+## ZX Spectrum emulator(s) 🌈 
+
+Heavily based on [OpenVegaPlus](https://github.com/alvaroalea/OpenVegaPlus) and [ASpectrum](https://www.sromero.org/wiki/spectrum/proyectos/aspectrum)
 
 - 48K
 - 128K
 
-Note that the menu presented when you start the 128K emulator has to be navigated with CAPS/SHIFT held and 6/7 as UP/DOWN. This differs from the Main Menu / Loader menu where 5/6/7 work as arrow keys regardless of CAPS/SHIFT being pressed.
+Note that the menu presented when you start the 128K emulator must be navigated with CAPS/SHIFT held and 6/7 as UP/DOWN. This differs from the ESP32 Rainbow Main Menu / Loader menu, where 5/6/7 work as arrow keys regardless of CAPS/SHIFT being pressed.
 
 ### LOAD/SAVE
 
