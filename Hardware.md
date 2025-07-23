@@ -95,6 +95,8 @@ Bumper case by [@andypiper](https://github.com/andypiper) ([3dprint.social](http
 ## Power
 
 <img align="right" src="https://github.com/user-attachments/assets/34b50b1b-0612-41ce-96e2-9ac6687f7232" width="200" title="power pads"/>
+<br clear="left"/>
+
 - all digital I/O is 3V3-tolerant unless stated
 - 5V rail is supplied from USB-C
 - can also be powered via pads near the battery and expansion connectors
