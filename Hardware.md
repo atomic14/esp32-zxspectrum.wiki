@@ -94,11 +94,10 @@ Bumper case by [@andypiper](https://github.com/andypiper) ([3dprint.social](http
 
 ## Power
 
+<img align="right" src="https://github.com/user-attachments/assets/34b50b1b-0612-41ce-96e2-9ac6687f7232" width="200" title="power pads"/>
 - all digital I/O is 3V3-tolerant unless stated
 - 5V rail is supplied from USB-C
 - can also be powered via pads near the battery and expansion connectors
-<img style="margin: 50px" src="https://github.com/user-attachments/assets/34b50b1b-0612-41ce-96e2-9ac6687f7232" width="200" title="power pads"/>
-
 - also see [battery](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#battery) above, and [LED](https://github.com/atomic14/esp32-zxspectrum/wiki/Hardware#led) for power status information
 - [main documentation](https://esp32rainbow.com/docs#power)
 
