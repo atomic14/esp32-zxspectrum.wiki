@@ -76,7 +76,7 @@ Bumper case by [@andypiper](https://github.com/andypiper) ([3dprint.social](http
   - lit green -> 3V3 power supply is active
 - D3 
   - lit green -> 5V power is available from the USB-C port
-  - lit red -> both battery and USB-C power attached
+  - lit red -> battery charging (both battery and USB-C power attached)
 
 ## Memory
 
