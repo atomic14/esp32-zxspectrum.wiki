@@ -14,7 +14,7 @@
 
 ## Battery
 
-- 2 pin JST-PH 2.0 connector / Picoblade 1.25mm-compatible (the smaller one common with LiPo batteries)
+- 2 pin JST-ZH 2.0 connector / Picoblade 1.25mm-compatible (the smaller one common with LiPo batteries)
   - NB if you have batteries with Micro-JST / 1.25SH plugs (the larger ones also common on LiPo batteries), there are [adapters available](https://amzn.to/3GJ2mBV) so you don't have to solder or otherwise hack your connector cables. These work nicely.
 
 ## Bluetooth
